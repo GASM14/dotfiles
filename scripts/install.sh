@@ -39,6 +39,9 @@ ln -sf "$DOTFILES_DIR/.config/starship.toml" ~/.config/starship.toml
 mkdir -p ~/.config/lazygit
 ln -sf "$DOTFILES_DIR/.config/lazygit/config.yml" ~/.config/lazygit/config.yml
 
+mkdir -p ~/.config/mpv
+ln -sf "$DOTFILES_DIR/.config/mpv/mpv.conf" ~/.config/mpv/mpv.conf
+
 echo "🔄 A mudar a shell padrão para Zsh..."
 sudo chsh -s $(which zsh) $USER
 
