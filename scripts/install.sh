@@ -41,6 +41,7 @@ ln -sf "$DOTFILES_DIR/.config/lazygit/config.yml" ~/.config/lazygit/config.yml
 
 mkdir -p ~/.config/mpv
 ln -sf "$DOTFILES_DIR/.config/mpv/mpv.conf" ~/.config/mpv/mpv.conf
+ln -sfn "$DOTFILES_DIR/.config/mpv/scripts" ~/.config/mpv/scripts
 
 echo "🔄 A mudar a shell padrão para Zsh..."
 sudo chsh -s $(which zsh) $USER
