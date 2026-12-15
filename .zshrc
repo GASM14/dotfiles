@@ -1,3 +1,6 @@
+# PATH sem duplicados
+typeset -U path PATH
+
 # PATH local
 export PATH="$HOME/.local/bin:$PATH"
 
