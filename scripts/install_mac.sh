@@ -8,7 +8,7 @@ if ! command -v brew &> /dev/null; then
 fi
 
 # Instalar dependências via Homebrew
-brew install zsh git curl wget unzip eza bat fzf fd ripgrep starship
+brew install zsh git curl wget unzip eza bat fzf fd ripgrep starship mpv
 
 # Instalar Zoxide
 curl -sS https://raw.githubusercontent.com/ajeetdsouza/zoxide/main/install.sh | bash
@@ -29,6 +29,12 @@ ln -sf "$DOTFILES_DIR/.zshrc" ~/.zshrc
 ln -sf "$DOTFILES_DIR/.config/ghostty/config" ~/.config/ghostty/config
 ln -sf "$DOTFILES_DIR/.config/starship.toml" ~/.config/starship.toml
 ln -sf "$DOTFILES_DIR/.config/lazygit/config.yml" ~/.config/lazygit/config.yml
+
+# mpv
+mkdir -p ~/.config/mpv/script-opts
+ln -sf "$DOTFILES_DIR/.config/mpv/mpv.conf" ~/.config/mpv/mpv.conf
+ln -sfn "$DOTFILES_DIR/.config/mpv/scripts" ~/.config/mpv/scripts
+ln -sf "$DOTFILES_DIR/.config/mpv/script-opts/file_browser.conf" ~/.config/mpv/script-opts/file_browser.conf
 
 # Mudar shell para Zsh
 sudo chsh -s $(which zsh) $USER
