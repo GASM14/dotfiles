@@ -29,6 +29,7 @@ ln -sf "$DOTFILES_DIR/.zshrc" ~/.zshrc
 ln -sf "$DOTFILES_DIR/.config/ghostty/config" ~/.config/ghostty/config
 ln -sf "$DOTFILES_DIR/.config/starship.toml" ~/.config/starship.toml
 ln -sf "$DOTFILES_DIR/.config/lazygit/config.yml" ~/.config/lazygit/config.yml
+ln -sf "$DOTFILES_DIR/.gitconfig" ~/.gitconfig
 
 # mpv
 mkdir -p ~/.config/mpv/script-opts

@@ -38,6 +38,7 @@ ln -sf "$DOTFILES_DIR/.config/starship.toml" ~/.config/starship.toml
 # (Opcional) Se tiver configuração do lazygit, descomente as linhas abaixo
 mkdir -p ~/.config/lazygit
 ln -sf "$DOTFILES_DIR/.config/lazygit/config.yml" ~/.config/lazygit/config.yml
+ln -sf "$DOTFILES_DIR/.gitconfig" ~/.gitconfig
 
 mkdir -p ~/.config/mpv
 ln -sf "$DOTFILES_DIR/.config/mpv/mpv.conf" ~/.config/mpv/mpv.conf
